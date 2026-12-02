@@ -1,16 +1,16 @@
 # Kirka daily report - 2026-12-02
 
-_Generated 14:11. Sources refreshed: archive, creators, shop, traders, collect, snapshot. Skipped: feeds, quests, maps, live._
+_Generated 19:57. Sources refreshed: archive, creators, shop, traders, collect, snapshot. Skipped: feeds, quests, maps, live._
 
 ## Players online
-- Now: **176** in game. Peak today: **210**.
-- Busiest region: **EU** (84).
+- Now: **120** in game. Peak today: **210**.
+- Busiest region: **NA** (56).
 
 ## Top players today
 1. **wasd** - 46,950
 2. **Emersed** - 33,780
 3. **ellipticmc** - 32,000
-4. **Osama** - 31,635
+4. **amasO** - 31,635
 5. **_ZenyugN** - 24,670
 
 ## Top clans today
