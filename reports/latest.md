@@ -1,24 +1,24 @@
 # Kirka daily report - 2026-12-15
 
-_Generated 01:47. Sources refreshed: archive, creators, shop, traders, snapshot. Skipped: feeds, quests, maps, collect, live._
+_Generated 08:02. Sources refreshed: archive, creators, shop, traders, snapshot. Skipped: feeds, quests, maps, collect, live._
 
 ## Players online
-- Now: **97** in game. Peak today: **101**.
-- Busiest region: **NA** (37).
+- Now: **184** in game. Peak today: **184**.
+- Busiest region: **EU** (71).
 
 ## Top players today
-1. **REDODUA** - 197,840
-2. **Emersed** - 170,795
-3. **.qck** - 135,350
-4. **dsnfkjsn** - 126,950
-5. **Pro9OrPolaris** - 124,500
+1. **Luke** - 17,475
+2. **AightBet** - 17,025
+3. **Dragon|Hunter** - 16,325
+4. **Bailey543731** - 15,310
+5. **SHADOW** - 14,390
 
 ## Top clans today
-1. **Polaris** - 24,208,670
-2. **not_PRO9** - 15,694,725
-3. **PRO9** - 10,529,010
-4. **Frost** - 7,024,370
-5. **|TheLords|** - 5,243,010
+1. **Polaris** - 24,372,920
+2. **not_PRO9** - 15,944,860
+3. **PRO9** - 10,600,270
+4. **Frost** - 7,182,095
+5. **|TheLords|** - 5,351,900
 
 ## Shop
 - Sets: Comic (850), Blast (850)
