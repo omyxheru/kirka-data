@@ -1,24 +1,24 @@
-# Kirka daily report - 2026-12-17
+# Kirka daily report - 2026-12-18
 
-_Generated 22:03. Sources refreshed: archive, creators, shop, traders, snapshot. Skipped: feeds, quests, maps, collect, live._
+_Generated 05:23. Sources refreshed: archive, creators, shop, snapshot. Skipped: feeds, quests, maps, traders, collect, live._
 
 ## Players online
-- Now: **90** in game. Peak today: **227**.
-- Busiest region: **NA** (43).
+- Now: **106** in game. Peak today: **146**.
+- Busiest region: **ASIA** (33).
 
 ## Top players today
-1. **Tomate** - 260,330
+1. **Tomate** - 301,985
 2. **Mochi** - 208,530
-3. **Luke** - 169,670
-4. **ImInnocent** - 133,825
-5. **Chosen** - 112,975
+3. **Luke** - 188,075
+4. **dsnfkjsn** - 171,285
+5. **Ramses_king** - 134,425
 
 ## Top clans today
-1. **Polaris** - 27,445,585
-2. **not_PRO9** - 19,398,950
-3. **PRO9** - 11,909,420
-4. **Frost** - 8,179,705
-5. **|TheLords|** - 6,214,035
+1. **Polaris** - 27,586,030
+2. **not_PRO9** - 19,726,950
+3. **PRO9** - 12,001,970
+4. **Frost** - 8,238,675
+5. **|TheLords|** - 6,360,525
 
 ## Shop
 - Sets: Comic (850), Blast (850)
