@@ -1,24 +1,24 @@
-# Kirka daily report - 2027-01-01
+# Kirka daily report - 2027-01-02
 
-_Generated 19:50. Sources refreshed: archive, creators, shop, traders, snapshot. Skipped: feeds, quests, maps, collect, live._
+_Generated 06:10. Sources refreshed: archive, creators, shop, snapshot. Skipped: feeds, quests, maps, traders, collect, live._
 
 ## Players online
-- Now: **122** in game. Peak today: **192**.
-- Busiest region: **NA** (46).
+- Now: **141** in game. Peak today: **158**.
+- Busiest region: **ASIA** (57).
 
 ## Top players today
-1. **Lucifer** - 210,835
-2. **ImowGRASS** - 159,625
-3. **REDODUA** - 148,390
-4. **Nocturnal.** - 148,350
-5. **HISOKA** - 133,425
+1. **REDODUA** - 338,940
+2. **HISOKA** - 322,790
+3. **Lucifer** - 210,835
+4. **Nocturnal.** - 200,680
+5. **Gold** - 190,410
 
 ## Top clans today
-1. **Squirt** - 1,178,970
-2. **Polaris** - 755,530
-3. **PRO9** - 694,345
-4. **not_PRO9** - 522,690
-5. **Frost** - 250,525
+1. **Squirt** - 2,013,681
+2. **Polaris** - 1,300,795
+3. **PRO9** - 973,689
+4. **not_PRO9** - 904,137
+5. **Wock** - 421,740
 
 ## Shop
 - Sets: Comic (850), Blast (850)
